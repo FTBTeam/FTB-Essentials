@@ -156,7 +156,7 @@ public class TPACommand implements FTBCommand {
 
         player.sendSystemMessage(Component.translatable("ftbessentials.tpa.denied"));
 
-        ServerPlayer player2 = player.level().getServer().getPlayerList().getPlayer(request.target().getUuid());
+        ServerPlayer player2 = player.level().getServer().getPlayerList().getPlayer(request.source().getUuid());
 
         if (player2 != null) {
             player2.sendSystemMessage(Component.translatable("ftbessentials.tpa.denied"));
